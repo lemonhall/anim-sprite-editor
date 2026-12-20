@@ -234,3 +234,7 @@ By addressing these points, particularly the event flow and cache-busting techni
 ---
 
 _此 README 文档将随着项目进展持续更新。_
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
